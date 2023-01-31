@@ -1,1 +1,1 @@
-# Welcome to the GraphiXtreme wiki!
+# Welcome to the GraphiXtreme
